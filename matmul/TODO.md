@@ -1,0 +1,3 @@
+- [ ] I can link these individual kernels to the overleaf document.
+- [ ] I can clean up the common bits into util files
+- [ ] A separate file can host asserts and datasets.
